@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="6" total="7" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-23T19:48:13 IST" name="Default suite" finished-at="2025-07-23T19:48:13 IST" duration-ms="118">
+    <groups>
+    </groups>
+    <test started-at="2025-07-23T19:48:13 IST" name="Default test" finished-at="2025-07-23T19:48:13 IST" duration-ms="118">
+      <class name="days.series.Day19">
+        <test-method signature="findLongestSubArrayWithSum()[pri:0, instance:days.series.Day19@7c9d8e2]" started-at="2025-07-23T19:48:13 IST" name="findLongestSubArrayWithSum" finished-at="2025-07-23T19:48:13 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findLongestSubArrayWithSum -->
+      </class> <!-- days.series.Day19 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
